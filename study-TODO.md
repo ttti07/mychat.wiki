@@ -2,7 +2,7 @@
 
 * js {id, text} ... dictionary comprehension??
 
-* event loop architecture가 대세; 각 분야(UI, network, ...) 별로 event loop specification의 specification이 정의해나가고 있다(project reactor, ...); 각각의 spec마다 구현체 library 등이 다양하게 만들어지고 있다 (spring webflux, ...)
+* event loop architecture가 대세; 각 분야(UI, network, ...) 별로 event loop architecture의 specification이 정의해나가고 있다(project reactor, ...); 각각의 spec마다 구현체 library 등이 다양하게 만들어지고 있다 (spring webflux, ...)
   - reactive streams (specification) 읽어보자 https://github.com/reactive-streams/reactive-streams-jvm/blob/v1.0.2/README.md
   - 기존 MVC servlet stack은 tomcat 등을 주로 썼으나, reactive stack은 netty 등을 사용
     - https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html
