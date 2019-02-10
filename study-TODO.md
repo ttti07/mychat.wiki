@@ -1,4 +1,6 @@
-* redux thunk는 ajax를 사용할 때는 거의 필수
+* redux thunk
+  - ajax를 사용할 때는 거의 필수
+  - actions(i.e. `sentText`)가 function object를 리턴하더라도 처리할 수 있게 해준다..?
 
 * js {id, text} ... dictionary comprehension??
 
