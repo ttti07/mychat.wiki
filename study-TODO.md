@@ -7,3 +7,4 @@
   - 기존 MVC servlet stack은 tomcat 등을 주로 썼으나, reactive stack은 netty 등을 사용
     - https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html
 * gradle, spring boot, 
+* redux의 specification은 flux라고 https://haruair.github.io/flux/docs/overview.html
