@@ -10,3 +10,6 @@
     - https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html
 * gradle, spring boot, 
 * redux의 specification은 flux라고 https://haruair.github.io/flux/docs/overview.html
+* java classpath https://opentutorials.org/module/516/5527
+* https://developer.github.com/apps/building-oauth-apps/
+* axios: javascript에서 ajax call 할 때 주로 쓰는 library. jquery가 너무 무거워서 이걸 쓰는 경향이 많아짐.
