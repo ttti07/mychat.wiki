@@ -15,3 +15,6 @@
 * axios: javascript에서 ajax call 할 때 주로 쓰는 library. jquery가 너무 무거워서 이걸 쓰는 경향이 많아짐.
 * javascript import 원리
 * jwt
+* client에서 websocket session이 살아있는지는 어떻게 확인하는가? (구글링 해도 안 나오는 내용 ㅠㅠ)
+  - 일단 websocket 기본지식 https://d2.naver.com/helloworld/1336
+* osi layer3의 IP table (=routing table) http://www.scs.stanford.edu/10au-cs144/notes/
