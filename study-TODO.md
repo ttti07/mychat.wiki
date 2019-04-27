@@ -8,7 +8,7 @@
   - reactive streams (specification) 읽어보자 https://github.com/reactive-streams/reactive-streams-jvm/blob/v1.0.2/README.md
   - 기존 MVC servlet stack은 tomcat 등을 주로 썼으나, reactive stack은 netty 등을 사용
     - https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html
-* gradle, spring boot, 
+* gradle, spring boot
 * redux의 specification은 flux라고 https://haruair.github.io/flux/docs/overview.html
 * java classpath https://opentutorials.org/module/516/5527
 * https://developer.github.com/apps/building-oauth-apps/
@@ -18,4 +18,20 @@
 * client에서 websocket session이 살아있는지는 어떻게 확인하는가? (구글링 해도 안 나오는 내용 ㅠㅠ)
   - 일단 websocket 기본지식 https://d2.naver.com/helloworld/1336
 * osi layer3의 IP table (=routing table) http://www.scs.stanford.edu/10au-cs144/notes/
-* npm run dev
+
+### 설치 및 실행
+* intelliJ 설치
+  - gradle은 자동 설치됨
+  - Edit Configurations > Add New Configuration > Application
+    - Main class, Working directory, Use classpath of module 설정
+  - File > Settings > Build, Execution, Deployment > Compiler > Annotation Processs
+    - Enable annotation processing에 체크
+* mongodb는 PC에 적절히 설치, mongod 띄워두기
+* npm, webpack 설치
+```shell
+# npm은 apt나 brew 등으로 설치
+cd mychat/client
+npm install
+#npm install babel-loader@next  # https://github.com/FormidableLabs/spectacle/issues/522
+npm run dev
+```
