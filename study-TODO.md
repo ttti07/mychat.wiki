@@ -18,7 +18,7 @@
 * client에서 websocket session이 살아있는지는 어떻게 확인하는가? (구글링 해도 안 나오는 내용 ㅠㅠ)
   - 일단 websocket 기본지식 https://d2.naver.com/helloworld/1336
 * osi layer3의 IP table (=routing table) http://www.scs.stanford.edu/10au-cs144/notes/
-* redux의 dynamic(동적) state binding
+* redux의 dynamic(동적) state binding: https://reactjs.org/docs/context.html#when-to-use-context
 
 ### 설치 및 실행
 * intelliJ 설치
